@@ -51,7 +51,7 @@ public class Pink_Chocolate_V8 : ModuleRules
 
 			// Presentation, UI & Audio
 			"Glyphic",
-			"Sonant",
+			// "Sonant",
 			"EasyMultiSave"
 		});
 

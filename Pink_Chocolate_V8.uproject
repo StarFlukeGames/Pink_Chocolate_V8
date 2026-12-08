@@ -294,7 +294,7 @@
 		{
 			"Name": "FastNoiseGenerator",
 			"Enabled": true,
-			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/527737f42da544e9abf8607a40495fbd"
+			"MarketplaceURL": "https://www.fab.com/listings/c1d444fc-54cc-4f11-8a4a-c0c41112a321"
 		},
 		{
 			"Name": "FlyTo",
@@ -303,11 +303,20 @@
 		{
 			"Name": "GameManagers",
 			"Enabled": true,
-			"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/"
+			"SupportedTargetPlatforms": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
 		},
 		{
 			"Name": "GlobalEvents",
-			"Enabled": true
+			"Enabled": true,
+			"SupportedTargetPlatforms": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
 		},
 		{
 			"Name": "Glyphic",
@@ -320,7 +329,11 @@
 		{
 			"Name": "IniConfig",
 			"Enabled": true,
-			"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/36b2129b-6724-4cb1-8443-022c64fb2a3a"
+			"SupportedTargetPlatforms": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
 		},
 		{
 			"Name": "ItemData",
@@ -499,7 +512,7 @@
 		},
 		{
 			"Name": "Sonant",
-			"Enabled": true,
+			"Enabled": false,
 			"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/0d59694e-e827-48d0-b0fc-d9a25b3d6968"
 		},
 		{
