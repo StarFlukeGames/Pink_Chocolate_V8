@@ -20,10 +20,9 @@ bool UPChocMusicAudioLibrary::ApplyPassParamsAndPlay(UAudioComponent* AudioComp,
 	}
 
 	AudioComp->SetObjectParameter(TEXT("MusicWave"), Params.MusicWave);
-	AudioComp->SetFloatParameter(TEXT("PitchShiftSemitones"), SafePitch);
-	AudioComp->SetFloatParameter(TEXT("VolumeMultiplier"), SafeVolume);
-	AudioComp->SetFloatParameter(TEXT("FilterCutoffHz"), SafeCutoff);
-	AudioComp->SetBoolParameter(TEXT("bLoop"), !Params.bOneLoop);
+	AudioComp->SetFloatParameter(TEXT("Pitch"), SafePitch);
+	AudioComp->SetFloatParameter(TEXT("Volume"), SafeVolume);
+	AudioComp->SetFloatParameter(TEXT("Filter"), SafeCutoff);
 
 	AudioComp->Play();
 	return true;
